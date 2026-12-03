@@ -1,5 +1,11 @@
 # Rezka Noctalia
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Core: ModernByte/rezka](https://img.shields.io/badge/core-ModernByte%2Frezka-blue.svg)](https://github.com/ModernByte/rezka)
+[![Status: planned](https://img.shields.io/badge/status-planned-informational.svg)](docs/plans/roadmap.md)
+[![Noctalia v5+](https://img.shields.io/badge/noctalia-v5%2B-purple.svg)](https://noctalia.dev)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](AGENTS.md)
+
 **Плагин Noctalia для [Rezka](https://github.com/ModernByte/rezka)** — тонкий
 UI-фронтенд к демону загрузчика: panel, widget, launcher, уведомления.
 
