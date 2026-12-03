@@ -15,3 +15,4 @@
   архитектура entry points, ADR «тонкий плагин».
 - `docs/reference/ipc-protocol.md` — указатель на канон протокола в основном
   репозитории.
+- Бейджи в README, `LICENSE` (MIT) и `STATUS.md`.
